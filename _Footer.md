@@ -1,1 +1,3 @@
-本網誌修改自維基百科，使用[CC-BY-SA](https://zh.wikipedia.org/wiki/Wikipedia:CC_BY-SA_3.0%E5%8D%8F%E8%AE%AE%E6%96%87%E6%9C%AC)授權
+我的程式是修改自W3Schools ，網址為https://www.w3schools.com/js/default.asp
+作業來源有些是自己的上課筆記內容，或是從W3Schools網站抓取一些重要內容過來。
+
